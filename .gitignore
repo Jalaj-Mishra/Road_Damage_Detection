@@ -1,11 +1,25 @@
+# Virtual Environment
 venv/
+
+# Environment Variables — secrets never go to git
 .env
+
+# Python bytecode — auto generated, machine specific
 *.pyc
 __pycache__/
+
+# Local database
 db.sqlite3
+
+# Logs — runtime generated, machine specific
 logs/
 *.log
+
+# Type checker cache
 .mypy_cache/
+
+# Test cache
 .pytest_cache/
+
+# ML model weights — too large, use cloud storage
 ml_models/*.pt
-*__init__.py
