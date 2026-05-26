@@ -1,0 +1,11 @@
+-r base.in
+pytest
+pytest-django
+pytest-cov
+black
+isort
+flake8
+mypy
+pre-commit
+django-debug-toolbar
+ipython
