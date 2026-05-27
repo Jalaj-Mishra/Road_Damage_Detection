@@ -9,3 +9,7 @@ ALLOWED_HOSTS = config(
 )
 
 DATABASES = {"default": dj_database_url.parse(config("DATABASE_URL"))}
+
+# CORS_ALLOWED_ORIGINS = [
+#     "https://yourdomain.com",
+# ]

@@ -16,3 +16,6 @@ DATABASES = {
         conn_health_checks=True,
     )
 }
+
+
+CORS_ALLOW_ALL_ORIGINS = True

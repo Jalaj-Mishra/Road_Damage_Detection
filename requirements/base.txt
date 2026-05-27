@@ -7,7 +7,9 @@
 amqp==5.3.1
     # via kombu
 asgiref==3.11.1
-    # via django
+    # via
+    #   django
+    #   django-cors-headers
 billiard==4.2.4
     # via celery
 branca==0.8.2
@@ -47,8 +49,16 @@ django==4.2
     # via
     #   -r requirements/base.in
     #   dj-database-url
+    #   django-cors-headers
     #   djangorestframework
+    #   djangorestframework-simplejwt
+django-cors-headers==4.9.0
+    # via -r requirements/base.in
 djangorestframework==3.17.1
+    # via
+    #   -r requirements/base.in
+    #   djangorestframework-simplejwt
+djangorestframework-simplejwt==5.5.1
     # via -r requirements/base.in
 filelock==3.29.0
     # via torch
@@ -120,6 +130,8 @@ psutil==7.2.2
     # via ultralytics
 psycopg2-binary==2.9.12
     # via -r requirements/base.in
+pyjwt==2.13.0
+    # via djangorestframework-simplejwt
 pyogrio==0.12.1
     # via geopandas
 pyparsing==3.3.2
